@@ -217,6 +217,52 @@
     </Images>
   </Ad>
   <Ad>
+    <Id>mk205s</Id>
+    <ListingFee>Package</ListingFee>
+    <Category>Коммерческая недвижимость</Category>
+    <OperationType>Продам</OperationType>
+    <TransactionType>Продажа</TransactionType>
+    <PropertyRights>Собственник</PropertyRights>
+    <Address>г. Жирновск, ул. Ломоносова, 54</Address>
+    <Latitude>50.9757641</Latitude>
+    <Longitude>44.7777224</Longitude>
+    <Title>Здание 1123 м² под отель, медицинский центр, торговые офисы — центр Жирновска первая линия</Title>
+    <ObjectType>Помещение свободного назначения</ObjectType>
+    <Description>Отдельно стоящее 3-этажное здание 1123 м² в самом центре Жирновска — над отделением Почты России, на ул. Ломоносова, 54. 2-й этаж и цоколь — с ремонтом, тёплые, часть кабинетов уже сдаётся малому бизнесу — действующий денежный поток с первого дня владения. 3-й этаж — черновая отделка (бетон), апсайд под гостиницу, апартаменты или доп. офисы.
+
+Идеально под отель: самый центр города, рядом деловая часть и администрация, а Жирновск — нефтяной райцентр с постоянным потоком вахтовиков и командированных, которым нужно организованное размещение. Есть эскизный дизайн-проект переоборудования под гостиницу/бизнес-центр (визуализация входной группы и планировка этажа под номера — см. фото в галерее).
+
+Рядом на той же улице — пункты выдачи Wildberries и Ozon, трафик подтверждён рынком. Жирновск — нефтяной райцентр (ЖНГДУ «Лукойл», РИТЭК), стабильный спрос на организованные помещения в центре. Продажа строго целиком, напрямую от компании. 9 999 999 ₽ (≈8 900 ₽/м²).
+
+ВАЖНОЕ ПРО СОСТОЯНИЕ: в здании работает отопление, оно не заморожено и не простаивает холодным. Для покупателя это значит, что не нужно вкладываться в восстановление системы и сушку стен — можно заходить и работать. Часть помещений уже занята арендаторами, остальные готовы к въезду.</Description>
+    <Price>9999999</Price>
+    <Square>1123.0</Square>
+    <Entrance>С улицы</Entrance>
+    <Floor>1</Floor>
+    <Heating>Центральное</Heating>
+    <BuildingType>Другой</BuildingType>
+    <ParkingType>На улице</ParkingType>
+    <ParkingAdditionally>Бесплатная</ParkingAdditionally>
+    <Decoration>Чистовая</Decoration>
+    <RentalType>Прямая</RentalType>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <InternetCalls>Да</InternetCalls>
+    <ContactPhone>+7 495 215-55-23</ContactPhone>
+    <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
+    <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/205_zhirnovsk.jpg</Layout>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/05.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/06.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/08.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/01.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/02.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/04.jpg?v=3" />
+    </Images>
+  </Ad>
+  <Ad>
     <Id>mk205</Id>
     <ListingFee>Package</ListingFee>
     <Category>Коммерческая недвижимость</Category>
