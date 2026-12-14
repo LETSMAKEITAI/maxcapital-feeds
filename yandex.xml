@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-14T21:58:11+03:00</generation-date>
+  <generation-date>2026-12-14T21:58:24+03:00</generation-date>
   <offer internal-id="mk107s2">
     <type>продажа</type>
     <property-type>commercial</property-type>
@@ -332,7 +332,7 @@
     <location>
       <country>Россия</country>
       <region>Ивановская область</region>
-      <locality-name>Приволжск</locality-name>
+      <locality-name>село Новое</locality-name>
       <address>Ивановская обл., Приволжский р-н, Новское сельское поселение, с. Новое, мкр-н Дружба, 12</address>
       <latitude>57.459187</latitude>
       <longitude>41.511353</longitude>
@@ -721,7 +721,7 @@
     <location>
       <country>Россия</country>
       <region>Ивановская область</region>
-      <locality-name>Приволжск</locality-name>
+      <locality-name>село Новое</locality-name>
       <address>Ивановская обл., Приволжский р-н, Новское сельское поселение, с. Новое, мкр-н Дружба, 12</address>
       <latitude>57.459187</latitude>
       <longitude>41.511353</longitude>
