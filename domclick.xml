@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-14T10:30:23+03:00</generation-date>
+  <generation-date>2026-12-14T21:58:11+03:00</generation-date>
   <offer internal-id="mk107s2">
     <type>продажа</type>
     <property-type>commercial</property-type>
@@ -8,6 +8,8 @@
     <commercial-type>warehouse</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Новосибирск</locality-name>
       <address>Новосибирск, ул. 25 лет Октября, 9</address>
       <latitude>55.071925</latitude>
       <longitude>82.9656049</longitude>
@@ -54,6 +56,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Новосибирск</locality-name>
       <address>Новосибирск, ул. Кирова, 152, Октябрьский р-н</address>
     </location>
     <price>
@@ -93,6 +97,8 @@
     <commercial-type>office</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Новосибирск</locality-name>
       <address>Новосибирск, ул. Некрасова, 48</address>
       <latitude>55.0454996</latitude>
       <longitude>82.9270206</longitude>
@@ -134,6 +140,8 @@
     <commercial-type>retail</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Купино</locality-name>
       <address>Купино, ул. Советов, 80А</address>
       <latitude>54.3630213</latitude>
       <longitude>77.2935593</longitude>
@@ -175,6 +183,8 @@
     <commercial-type>retail</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Здвинск</locality-name>
       <address>Здвинск, ул. Карла Маркса, 11</address>
       <latitude>54.7004642</latitude>
       <longitude>78.6595087</longitude>
@@ -226,6 +236,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Волгоградская область</region>
+      <locality-name>Жирновск</locality-name>
       <address>г. Жирновск, ул. Ломоносова, 54</address>
       <latitude>50.9757641</latitude>
       <longitude>44.7777224</longitude>
@@ -270,6 +282,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Волгоградская область</region>
+      <locality-name>Жирновск</locality-name>
       <address>г. Жирновск, ул. Ломоносова, 54</address>
       <latitude>50.9757641</latitude>
       <longitude>44.7777224</longitude>
@@ -317,6 +331,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ивановская область</region>
+      <locality-name>Приволжск</locality-name>
       <address>Ивановская обл., Приволжский р-н, Новское сельское поселение, с. Новое, мкр-н Дружба, 12</address>
       <latitude>57.459187</latitude>
       <longitude>41.511353</longitude>
@@ -372,6 +388,8 @@
     <commercial-type>warehouse</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ивановская область</region>
+      <locality-name>Приволжск</locality-name>
       <address>Ивановская обл., г. Приволжск, ул. Малая Московская, 37Б</address>
       <latitude>57.3867219</latitude>
       <longitude>41.2877925</longitude>
@@ -419,6 +437,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ивановская область</region>
+      <locality-name>Пучеж</locality-name>
       <address>Ивановская обл., г. Пучеж, ул. Заводская, 3</address>
       <latitude>56.9721346</latitude>
       <longitude>43.1706229</longitude>
@@ -478,6 +498,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ивановская область</region>
+      <locality-name>Пучеж</locality-name>
       <address>Ивановская обл., г. Пучеж, ул. Заводская, 3</address>
       <latitude>56.9721346</latitude>
       <longitude>43.1706229</longitude>
@@ -528,6 +550,8 @@
     <commercial-type>warehouse</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Москва</region>
+      <locality-name>Москва</locality-name>
       <address>Москва, ул. Енисейская, 16/21</address>
       <latitude>55.864169</latitude>
       <longitude>37.6623119</longitude>
@@ -576,6 +600,8 @@
     <commercial-type>retail</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Москва</region>
+      <locality-name>Москва</locality-name>
       <address>Москва, Шмитовский проезд, 17</address>
       <latitude>55.7573566</latitude>
       <longitude>37.5486015</longitude>
@@ -632,6 +658,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Москва</region>
+      <locality-name>Москва</locality-name>
       <address>Москва, Рочдельская, 11/5</address>
       <latitude>55.7561961</latitude>
       <longitude>37.5708632</longitude>
@@ -692,6 +720,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ивановская область</region>
+      <locality-name>Приволжск</locality-name>
       <address>Ивановская обл., Приволжский р-н, Новское сельское поселение, с. Новое, мкр-н Дружба, 12</address>
       <latitude>57.459187</latitude>
       <longitude>41.511353</longitude>
@@ -744,6 +774,8 @@
     <commercial-type>retail</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Свердловская область</region>
+      <locality-name>Новоуральск</locality-name>
       <address>Новоуральск, ул. М. Горького, 2а</address>
       <latitude>57.2583571</latitude>
       <longitude>60.1094424</longitude>
@@ -794,6 +826,8 @@
     <commercial-type>retail</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Свердловская область</region>
+      <locality-name>Новоуральск</locality-name>
       <address>Свердловская обл., Новоуральск, ул. Льва Толстого, 8а</address>
       <latitude>57.2389733</latitude>
       <longitude>60.0852822</longitude>
@@ -843,6 +877,8 @@
     <commercial-type>warehouse</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Новосибирск</locality-name>
       <address>Новосибирск, ул. 25 лет Октября, 9</address>
       <latitude>55.071925</latitude>
       <longitude>82.9656049</longitude>
@@ -895,6 +931,8 @@
     <commercial-type>office</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Новосибирск</locality-name>
       <address>Новосибирск, ул. Октябрьская, 16а</address>
     </location>
     <price>
@@ -928,6 +966,8 @@
     <commercial-type>warehouse</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ярославская область</region>
+      <locality-name>Рыбинск</locality-name>
       <address>Ярославская обл., г. Рыбинск, ул. Строительная, 3</address>
     </location>
     <price>
@@ -981,6 +1021,8 @@
     <commercial-type>hotel</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Ярославская область</region>
+      <locality-name>Рыбинск</locality-name>
       <address>Ярославская обл., Рыбинск, проспект 50 лет Октября, 32а</address>
     </location>
     <price>
@@ -1034,6 +1076,8 @@
     <commercial-type>free purpose</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Свердловская область</region>
+      <locality-name>Новоуральск</locality-name>
       <address>Свердловская обл., Новоуральск, ул. Льва Толстого, 8а</address>
       <latitude>57.2389733</latitude>
       <longitude>60.0852822</longitude>
@@ -1079,6 +1123,8 @@
     <commercial-type>office</commercial-type>
     <location>
       <country>Россия</country>
+      <region>Новосибирская область</region>
+      <locality-name>Купино</locality-name>
       <address>Купино, ул. Советов, 80А</address>
       <latitude>54.3630213</latitude>
       <longitude>77.2935593</longitude>
