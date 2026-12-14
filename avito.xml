@@ -228,11 +228,11 @@
     <Longitude>44.7777224</Longitude>
     <Title>Здание 1123 м² под отель, медицинский центр, торговые офисы — центр Жирновска первая линия</Title>
     <ObjectType>Помещение свободного назначения</ObjectType>
-    <Description>Отдельно стоящее 3-этажное здание 1123 м² в самом центре Жирновска — над отделением Почты России, на ул. Ломоносова, 54. 2-й этаж и цоколь — с ремонтом, тёплые, часть кабинетов уже сдаётся малому бизнесу — действующий денежный поток с первого дня владения. 3-й этаж — черновая отделка (бетон), апсайд под гостиницу, апартаменты или доп. офисы.
+    <Description>Отдельно стоящее 3-этажное здание 1123 м² в самом центре Жирновска — над отделением Почты России, на ул. Ломоносова, 54. 2-й этаж и цоколь — с ремонтом, тёплые, часть кабинетов уже сдаётся малому бизнесу — действующий денежный поток с первого дня владения. 3-й этаж — черновая отделка (бетон), апсайд под гостиницу или доп. офисы.
 
-Идеально под отель: самый центр города, рядом деловая часть и администрация, а Жирновск — нефтяной райцентр с постоянным потоком вахтовиков и командированных, которым нужно организованное размещение. Есть эскизный дизайн-проект переоборудования под гостиницу/бизнес-центр (визуализация входной группы и планировка этажа под номера — см. фото в галерее).
+Под отель: центр города, рядом деловая часть и администрация, а Жирновск — нефтяной райцентр с постоянным потоком вахтовиков и командированных, которым нужно организованное размещение. Есть эскизный дизайн-проект переоборудования под гостиницу/бизнес-центр (визуализация входной группы и планировка этажа под номера — см. фото в галерее).
 
-Рядом на той же улице — пункты выдачи Wildberries и Ozon, трафик подтверждён рынком. Жирновск — нефтяной райцентр (ЖНГДУ «Лукойл», РИТЭК), стабильный спрос на организованные помещения в центре. Продажа строго целиком, напрямую от компании. 9 999 999 ₽ (≈8 900 ₽/м²).
+Рядом на той же улице — пункты выдачи Wildberries и Ozon, трафик подтверждён рынком. Жирновск — нефтяной райцентр, стабильный спрос на организованные помещения в центре. Продажа строго целиком, напрямую от компании. 9 999 999 ₽ (≈8 900 ₽/м²).
 
 ВАЖНОЕ ПРО СОСТОЯНИЕ: в здании работает отопление, оно не заморожено и не простаивает холодным. Для покупателя это значит, что не нужно вкладываться в восстановление системы и сушку стен — можно заходить и работать. Часть помещений уже занята арендаторами, остальные готовы к въезду.</Description>
     <Price>9999999</Price>
@@ -251,11 +251,11 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/205_zhirnovsk.jpg</Layout>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/06.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/08.jpg?v=3" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/04.jpg?v=3" />
@@ -279,7 +279,7 @@
 
 Отдельные кабинеты с окнами, санузлы на этаже, отопление и электричество, вход с улицы, парковка у здания.
 
-Подходит под офис, услуги, представительство, а также под проживание бригады или вахты подрядчика — один договор на компанию.
+Подходит под офис, услуги, представительство.
 
 От 10 000 ₽ в месяц, ставку называем под площадь и срок. Договор от 11 месяцев, коммунальные сверх ставки. Показ в любой день, на месте наш партнёр.</Description>
     <Price>10000</Price>
@@ -463,12 +463,12 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/05.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/06.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/03.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/04.jpg?v=2" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -485,7 +485,7 @@
     <ObjectType>Помещение свободного назначения</ObjectType>
     <Description>Здание 832 м² в Пучеже на Волге, Ивановская область — под гостиницу, базу отдыха, усадьбу или загородный проект.
 
-Волга — то, ради чего сюда едут. Пучеж стоит на берегу Горьковского водохранилища, и объект такого размера здесь можно использовать и как средство размещения, и как частную резиденцию, и под сезонный бизнес.
+Волга — то, ради чего сюда едут. Пучеж стоит на берегу Горьковского водохранилища, и объект такого размера здесь можно использовать и как средство размещения, и под сезонный бизнес.
 
 832 м² позволяют развести функции: жилые номера, общую зону, кухню и хозяйственный блок — без тесноты, которая обычно мешает переделать обычный дом под приём гостей.
 
@@ -512,15 +512,15 @@
     <ContactPhone>+7 495 215-55-23</ContactPhone>
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/05.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/06.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/03.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/04.jpg?v=2" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/05.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -535,11 +535,11 @@
     <Longitude>37.6623119</Longitude>
     <Title>Цоколь 79 м² с санузлом, ул. Енисейская</Title>
     <ObjectType>Помещение свободного назначения</ObjectType>
-    <Description>Готовое помещение 79,7 м² в Москве, улица Енисейская — цокольный этаж с санузлом, под апартаменты, студию или тихий бизнес без потока посетителей.
+    <Description>Готовое помещение 79,7 м² в Москве, улица Енисейская — цокольный этаж с санузлом, под студию, кабинет или тихий бизнес без потока посетителей.
 
 Санузел уже сделан — без мокрых работ.
 
-Что здесь размещают: апартаменты под сдачу, студию звукозаписи или танцев, мастерскую, склад интернет-магазина, кабинеты услуг, офис без клиентского потока.
+Что здесь размещают: студию звукозаписи или танцев, мастерскую, склад интернет-магазина, кабинеты услуг, офис без клиентского потока.
 
 Цена 10 500 000 ₽ за 79,7 м² — 131 700 ₽ за метр в Москве. Для сравнения: московская квартира такой же площади стоит кратно дороже, а для тихого бизнеса разницы в использовании нет.
 
@@ -584,11 +584,11 @@
     <Longitude>37.5486015</Longitude>
     <Title>Помещение 287 м² под шоурум, офис или коворкинг на первой линии — Шмитовский проезд</Title>
     <ObjectType>Помещение свободного назначения</ObjectType>
-    <Description>Свободного назначения 287 м² — в одной из самых растущих локаций центра Москвы.
+    <Description>Свободного назначения 287 м² — на Пресне, в центре Москвы.
 
 Вход через общий подъезд на Шмитовский проезд, но сразу за ним — своя отдельная дверь в помещение (в жилую часть не заходите). Всего у здания три подъезда: центральный со Шмитовского проезда + два боковых — можно сдать единым блоком под одного арендатора или разделить на несколько, у каждого блока свой вход с улицы через подъезд.
 
-Уникальное пространство: подходит и под шоурум, и под офисы одновременно — открытая планировка (стены снесены, потолок усилен, высота потолков ~4 м) позволяет организовать и презентационную зону, и рабочие кабинеты в одном помещении.
+Пространство подходит и под шоурум, и под офисы одновременно — открытая планировка (стены снесены, потолок усилен, высота потолков ~4 м) позволяет организовать и презентационную зону, и рабочие кабинеты в одном помещении.
 
 Локация — то, что делает адрес по-настоящему статусным: прямо по Шмитовскому проезду — подъезд к премиальному кварталу RedSide (8 корпусов 7–21 этажей, 950 квартир, закрытая охраняемая территория, 5 га, из них 3 га зелени). В соседнем доме, Шмитовский проезд 16, — новый 22-этажный дом «Шмитовский 16» с квартирами от 70 до 312 м², расположенный прямо напротив парка Красная Пресня. Рядом — Краснопресненская набережная и Москва-река, 5 минут пешком. Пресненский район — один из лидеров Москвы по росту цен на элитную недвижимость и инвестиционной привлекательности: сюда приходят покупатели с «живыми» деньгами, а не в кредит. Постоянный приток новых жителей премиум-класса рядом — это стабильный поток платёжеспособных клиентов для вашего бизнеса.
 
@@ -638,7 +638,7 @@
     <Address>Москва, Рочдельская, 11/5</Address>
     <Latitude>55.7561961</Latitude>
     <Longitude>37.5708632</Longitude>
-    <Title>VIP-офис или частная резиденция 192 м² у Дома Правительства РФ</Title>
+    <Title>VIP-офис 192 м² у Дома Правительства РФ</Title>
     <ObjectType>Помещение свободного назначения</ObjectType>
     <Description>VIP-офис/ПСН 192 м² — Москва, ул. Рочдельская, 11/5, цоколь (м. «Улица 1905 года», ~10–12 мин пешком)
 
@@ -776,13 +776,13 @@
     <VideoURL>https://rutube.ru/video/private/f29d0f2ba8ec264b3802c8afdc69898d/?p=faoPbzC38u1B0YQfDnlOig</VideoURL>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/gorkogo2a.jpg</Layout>
     <Images>
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ABGlc25iZkc6d4NRnmdRx3k/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%208%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ACZtUsNYxmTjiO1WtkLZF6Y/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%201%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AKibaYuG1156QZrolavuPS8/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%202%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AI3FQldNamg9dL6mjVjILMQ/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%203%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AG2vB2Pk9MR7SaN7vXE4K2g/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%204%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AHnVToMoaTH_CFcDNvSjqmU/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%205%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ALveGkjruDsCOy6vvLioH0M/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%207%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/06.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/00.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/01.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/02.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/03.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/04.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/05.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -802,9 +802,9 @@
 
 Планировка — два этажа: бывшее детское учреждение, спальни, санузлы по группам, пищеблок, кабинетная нарезка. Берите целиком или по этажу:
 • частный детский сад, школа, развивающий центр;
-• медицинский или реабилитационный центр, в том числе с проживанием;
+• медицинский или реабилитационный центр;
 • первый этаж — под магазин, аптеку или услуги с выходом к парковке;
-• проживание бригады подрядчика.
+.
 
 Здание доводим под арендатора до начала отделки. Запуск — весной 2027, бронируем сейчас.
 
@@ -825,13 +825,14 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/tolstogo8a.jpg</Layout>
     <Images>
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AHGVqWWcfTrDcLcAdKoAefU/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%209%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AGklJyN5q-X4pOQE46pIOi8/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%201%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ADWqU2G4MLkDsscl96HfvN8/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%202%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AOcBWdM5OH3hZo1hU2eVHXI/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%203%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AOuWv9_atKVf6f1R_plpZe8/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%204%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AGHrzqpx-QNNtV_ibMecXNc/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%205%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ANa_pq2A0t1z2Cu9yHKEBr0/207%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%90_/%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9B.%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%208%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%206%20%D0%9B.%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C8%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/05.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/06.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/07.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/00.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/01.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/02.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/03.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/04.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -929,7 +930,7 @@
 
 Блок 123,9 м², десять помещений. Сдаётся целиком за 30 000 ₽/мес. Смежные помещения объединяются без ремонта и по одному договору: перегородки уже стоят, ломать и восстанавливать ничего не нужно.
 
-Назначение по документам БТИ — торговое, складское и бытовое обслуживание. Магазин, пункт выдачи, склад, мастерская, парикмахерская, ремонт одежды или обуви здесь законны: менять назначение и согласовывать с администрацией не придётся.
+Назначение по документам БТИ — торговое, складское и бытовое обслуживание. Магазин, пункт выдачи, склад, мастерская, парикмахерская, ремонт одежды или обуви подходят под назначение помещения по документам.
 
 Инженерия городская, а не автономная: отопление от групповой котельной, холодная и горячая вода, канализация, газ, приточно-вытяжная вентиляция. Для бытовых услуг и небольшого производства это решающее — не нужно ставить бойлер и тянуть воду.
 
@@ -1056,13 +1057,13 @@
     <VideoURL>https://rutube.ru/video/private/f29d0f2ba8ec264b3802c8afdc69898d/?p=faoPbzC38u1B0YQfDnlOig</VideoURL>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/tolstogo8a.jpg</Layout>
     <Images>
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ABGlc25iZkc6d4NRnmdRx3k/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%208%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ACZtUsNYxmTjiO1WtkLZF6Y/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%201%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AKibaYuG1156QZrolavuPS8/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%202%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AI3FQldNamg9dL6mjVjILMQ/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%203%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AG2vB2Pk9MR7SaN7vXE4K2g/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%204%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/AHnVToMoaTH_CFcDNvSjqmU/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%205%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
-      <Image url="https://www.dropbox.com/scl/fo/rytrctr4sugb10ofvrrvv/ALveGkjruDsCOy6vvLioH0M/206%20%D0%B3.%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%83%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%90/%D0%A4%D0%BE%D1%82%D0%BE/%D1%84%D0%BE%D1%82%D0%BE%207%20%D0%9C.%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C2%D0%B0.jpg?rlkey=iopnovrmp4ffv4otdnk30j653&amp;raw=1" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/06.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/00.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/01.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/02.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/03.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/04.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/05.jpg" />
     </Images>
   </Ad>
   <Ad>
