@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-21T06:30:02+03:00</generation-date>
+  <generation-date>2026-12-22T06:30:02+03:00</generation-date>
   <offer internal-id="mk107s2">
     <type>продажа</type>
     <property-type>commercial</property-type>
@@ -44,10 +44,10 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/02.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/03.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/00.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/01.jpg?v=2</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/02.jpg?v=2</image>
   </offer>
   <offer internal-id="mk110">
     <type>аренда</type>
@@ -86,9 +86,9 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://realestate.maxcapital.ch/property/photos/kirova/02.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/kirova/03.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/kirova/01.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/photos/kirova/02.jpg</image>
   </offer>
   <offer internal-id="mk111">
     <type>аренда</type>
@@ -126,12 +126,12 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/00.jpg</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/05.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/06.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/01.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/02.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/03.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/04.jpg</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/05.jpg</image>
   </offer>
   <offer internal-id="mk201">
     <type>аренда</type>
@@ -169,12 +169,12 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/00.jpg?v=3</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/05.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/06.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/01.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/02.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/03.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/04.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/05.jpg?v=3</image>
   </offer>
   <offer internal-id="mk202">
     <type>аренда</type>
@@ -219,7 +219,6 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/07.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/08.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/00.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/01.jpg?v=3</image>
@@ -228,6 +227,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/04.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/05.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/06.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/07.jpg?v=3</image>
   </offer>
   <offer internal-id="mk205s">
     <type>продажа</type>
@@ -268,7 +268,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/08.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/01.jpg?v=3</image>
@@ -276,6 +275,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/04.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/05.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/06.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3</image>
   </offer>
   <offer internal-id="mk205">
     <type>аренда</type>
@@ -317,7 +317,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/08.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/01.jpg?v=3</image>
@@ -325,6 +324,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/04.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/05.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/06.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3</image>
   </offer>
   <offer internal-id="mk209s">
     <type>продажа</type>
@@ -370,7 +370,6 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/00.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/01.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/02.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/03.jpg?v=2</image>
@@ -384,6 +383,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/10.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/11.jpg?v=2</image>
     <image>https://realestate.maxcapital.ch/property/photos/ples-fasad/02.jpg</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/00.jpg?v=2</image>
   </offer>
   <offer internal-id="mk210s">
     <type>продажа</type>
@@ -429,10 +429,10 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/02.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/03.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/00.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/01.jpg</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/02.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/04.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/05.jpg</image>
   </offer>
@@ -488,7 +488,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/05.jpg?v=2</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2</image>
@@ -496,6 +495,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/03.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/04.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/06.jpg?v=2</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2</image>
   </offer>
   <offer internal-id="mk211s">
     <type>продажа</type>
@@ -542,7 +542,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/02.jpg?v=2</image>
@@ -550,6 +549,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/04.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/05.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/06.jpg?v=2</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2</image>
   </offer>
   <offer internal-id="mkd002s">
     <type>продажа</type>
@@ -591,7 +591,6 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/07.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/08.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/00.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/01.jpg?v=3</image>
@@ -600,6 +599,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/04.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/05.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/06.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/07.jpg?v=3</image>
   </offer>
   <offer internal-id="mkd007">
     <type>аренда</type>
@@ -643,7 +643,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/00.jpg?v=4</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/05.jpg?v=4</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/06.jpg?v=4</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/07.jpg?v=4</image>
     <image>https://realestate.maxcapital.ch/property/photos/shmitovskiy-17-stroyka/01.jpg</image>
@@ -654,6 +653,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/02.jpg?v=4</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/03.jpg?v=4</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/04.jpg?v=4</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/05.jpg?v=4</image>
   </offer>
   <offer internal-id="mkd008">
     <type>аренда</type>
@@ -700,7 +700,6 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/00.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/01.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/02.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/03.jpg?v=3</image>
@@ -714,6 +713,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/11.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/12.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/13.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/00.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/14.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/15.jpg?v=3</image>
   </offer>
@@ -756,7 +756,6 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/00.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/01.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/02.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/03.jpg?v=2</image>
@@ -770,6 +769,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/10.jpg?v=2</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/11.jpg?v=2</image>
     <image>https://realestate.maxcapital.ch/property/photos/ples-fasad/02.jpg</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/00.jpg?v=2</image>
   </offer>
   <offer internal-id="mk206">
     <type>аренда</type>
@@ -815,13 +815,13 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://realestate.maxcapital.ch/property/photos/206/00.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/01.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/02.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/03.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/04.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/05.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/06.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/photos/206/00.jpg</image>
   </offer>
   <offer internal-id="mk207">
     <type>аренда</type>
@@ -866,7 +866,6 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://realestate.maxcapital.ch/property/photos/207/06.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/207/07.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/207/00.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/207/01.jpg</image>
@@ -874,6 +873,7 @@
     <image>https://realestate.maxcapital.ch/property/photos/207/03.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/207/04.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/207/05.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/photos/207/06.jpg</image>
   </offer>
   <offer internal-id="mk107v">
     <type>аренда</type>
@@ -919,7 +919,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/00.jpg</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/08.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/09.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/01.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/02.jpg</image>
@@ -928,6 +927,7 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/05.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/06.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/07.jpg</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/08.jpg</image>
   </offer>
   <offer internal-id="mk102">
     <type>аренда</type>
@@ -961,8 +961,8 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/00.jpg</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/01.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/02.jpg</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/01.jpg</image>
   </offer>
   <offer internal-id="mk204">
     <type>аренда</type>
@@ -1010,7 +1010,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/01.jpg</image>
-    <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/08.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/09.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/02.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/03.jpg</image>
@@ -1018,6 +1017,7 @@
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/05.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/06.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/07.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/08.jpg</image>
   </offer>
   <offer internal-id="mk203d11">
     <type>аренда</type>
@@ -1064,7 +1064,6 @@
       <category>agency</category>
     </sales-agent>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk/fasad-01.jpg</image>
-    <image>https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr2.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr3.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk/parkovka-01.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk/parkovka-02.jpg</image>
@@ -1073,6 +1072,7 @@
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk/koridor-01.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk/koridor-02.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr1.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr2.jpg</image>
   </offer>
   <offer internal-id="mk207da">
     <type>аренда</type>
@@ -1113,13 +1113,13 @@
       <organization>MAXCAPITAL</organization>
       <category>agency</category>
     </sales-agent>
-    <image>https://realestate.maxcapital.ch/property/photos/206/00.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/01.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/02.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/03.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/04.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/05.jpg</image>
     <image>https://realestate.maxcapital.ch/property/photos/206/06.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/photos/206/00.jpg</image>
   </offer>
   <offer internal-id="mk201da">
     <type>аренда</type>
@@ -1161,11 +1161,11 @@
       <category>agency</category>
     </sales-agent>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/02.jpg?v=3</image>
-    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/05.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/06.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/00.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/01.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/03.jpg?v=3</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/04.jpg?v=3</image>
+    <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/05.jpg?v=3</image>
   </offer>
 </realty-feed>
