@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
-  <generation-date>2026-12-25T06:30:02+03:00</generation-date>
+  <generation-date>2026-12-26T06:30:02+03:00</generation-date>
   <offer internal-id="mk107s2">
     <type>продажа</type>
     <property-type>commercial</property-type>
@@ -132,6 +132,13 @@
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/03.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/04.jpg</image>
     <image>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/05.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/01.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/02.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/03.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/04.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis8/01.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis8/02.jpg</image>
+    <image>https://realestate.maxcapital.ch/property/foto/nekrasova-ofis8/03.jpg</image>
   </offer>
   <offer internal-id="mk201">
     <type>аренда</type>
