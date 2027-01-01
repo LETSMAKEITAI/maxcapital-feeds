@@ -40,10 +40,10 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <VideoURL>https://rutube.ru/video/private/ae77d647cbb4841a24eac2a921f59cfd/?p=WqeqQU-Vg5qYtqvzTclpcw</VideoURL>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/00.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/01.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/03.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25/00.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -79,9 +79,9 @@
     <ContactPhone>+7 983 000 2065</ContactPhone>
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
-      <Image url="https://realestate.maxcapital.ch/property/photos/kirova/01.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/kirova/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/kirova/03.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/kirova/01.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -116,12 +116,12 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/00.jpg" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/01.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/02.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/03.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/04.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/05.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/06.jpg" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/nekrasova/01.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/01.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/foto/nekrasova-ofis11/03.jpg" />
@@ -164,12 +164,12 @@
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/201_kupino.jpg</Layout>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/00.jpg?v=3" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/03.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/04.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/05.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/06.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/01.jpg?v=3" />
     </Images>
   </Ad>
   <Ad>
@@ -212,7 +212,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/202_zdvinsk.jpg</Layout>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/00.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/03.jpg?v=3" />
@@ -221,6 +220,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/06.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/07.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/08.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zdvinsk/00.jpg?v=3" />
     </Images>
   </Ad>
   <Ad>
@@ -261,7 +261,6 @@
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/205_zhirnovsk.jpg</Layout>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/04.jpg?v=3" />
@@ -269,6 +268,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/06.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/08.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3" />
     </Images>
   </Ad>
   <Ad>
@@ -308,7 +308,6 @@
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/205_zhirnovsk.jpg</Layout>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/03.jpg?v=3" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/04.jpg?v=3" />
@@ -316,6 +315,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/06.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/07.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/08.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/zhirnovsk/00.jpg?v=3" />
     </Images>
   </Ad>
   <Ad>
@@ -358,7 +358,6 @@
     <ContactPhone>+7 495 215-55-23</ContactPhone>
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/03.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/04.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/05.jpg?v=2" />
@@ -372,6 +371,7 @@
       <Image url="https://realestate.maxcapital.ch/property/photos/ples-fasad/02.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/00.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/01.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/02.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -417,10 +417,10 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/210_privolzhsk.jpg</Layout>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/00.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/01.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/02.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/03.jpg" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/00.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/04.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/privolzhsk/05.jpg" />
     </Images>
@@ -474,7 +474,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/05.jpg?v=2" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/03.jpg?v=2" />
@@ -482,6 +481,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/06.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -528,7 +528,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/00.jpg?v=2" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/03.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/04.jpg?v=2" />
@@ -536,6 +535,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/06.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/07.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/08.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/puchezh/01.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -577,7 +577,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/eniseyskaya.jpg</Layout>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/00.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/03.jpg?v=3" />
@@ -586,6 +585,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/06.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/07.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/08.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/enisejskaya/00.jpg?v=3" />
     </Images>
   </Ad>
   <Ad>
@@ -627,7 +627,6 @@
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/007_shmitovsky.jpg</Layout>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/00.jpg?v=4" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/07.jpg?v=4" />
       <Image url="https://realestate.maxcapital.ch/property/photos/shmitovskiy-17-stroyka/01.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/shmitovskiy-17-stroyka/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/shmitovskiy-17-stroyka/03.jpg" />
@@ -638,6 +637,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/04.jpg?v=4" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/05.jpg?v=4" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/06.jpg?v=4" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/shmitovskiy/07.jpg?v=4" />
     </Images>
   </Ad>
   <Ad>
@@ -681,7 +681,6 @@
     <VideoURL>https://rutube.ru/video/private/85110d9602b9bc3d9154df9ace98f4c0/?p=CvPHlbkX6wfFvZSk5QeXxw</VideoURL>
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/008_rochdelskaya.jpg</Layout>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/03.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/04.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/05.jpg?v=3" />
@@ -695,6 +694,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/13.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/00.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/01.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/02.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/14.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/rochdelskaya/15.jpg?v=3" />
     </Images>
@@ -731,7 +731,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <VideoURL>https://rutube.ru/video/private/66ee122554e8b8f4e60a9f4f5d151cad/?p=4ouz1zJTwtfj6PjKWLfp1g</VideoURL>
     <Images>
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/02.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/03.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/04.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/05.jpg?v=2" />
@@ -745,6 +744,7 @@
       <Image url="https://realestate.maxcapital.ch/property/photos/ples-fasad/02.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/00.jpg?v=2" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/01.jpg?v=2" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/plyos-levitana/02.jpg?v=2" />
     </Images>
   </Ad>
   <Ad>
@@ -787,13 +787,13 @@
     <VideoURL>https://rutube.ru/video/private/f29d0f2ba8ec264b3802c8afdc69898d/?p=faoPbzC38u1B0YQfDnlOig</VideoURL>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/gorkogo2a.jpg</Layout>
     <Images>
-      <Image url="https://realestate.maxcapital.ch/property/photos/206/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/03.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/04.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/05.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/06.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/00.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/01.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/02.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -836,7 +836,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/tolstogo8a.jpg</Layout>
     <Images>
-      <Image url="https://realestate.maxcapital.ch/property/photos/207/00.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/207/01.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/207/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/207/03.jpg" />
@@ -844,6 +843,7 @@
       <Image url="https://realestate.maxcapital.ch/property/photos/207/05.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/207/06.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/207/07.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/207/00.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -885,7 +885,6 @@
     <VideoURL>https://rutube.ru/video/private/43cced081abeb70ddffa1e56a9bfe25c/?p=xruecVxTKRgRL4gLUQ1HPQ</VideoURL>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/00.jpg" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/01.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/02.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/03.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/04.jpg" />
@@ -894,6 +893,7 @@
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/07.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/08.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/09.jpg" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrya25v/01.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -924,8 +924,8 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/00.jpg" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/01.jpg" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/02.jpg" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/oktyabrskaya16a/01.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -970,7 +970,6 @@
     <ManagerName>Отдел аренды MAXCAPITAL</ManagerName>
     <Images>
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/01.jpg" />
-      <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/03.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/04.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/05.jpg" />
@@ -978,6 +977,7 @@
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/07.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/08.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/09.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-stroitelnaya/02.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -1022,7 +1022,6 @@
     <Layout>https://realestate.maxcapital.ch/property/plans/plan_cokol.jpg</Layout>
     <Images>
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk/fasad-01.jpg" />
-      <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk/parkovka-01.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk/parkovka-02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk/parkovka-03.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk/fasad-02.jpg" />
@@ -1031,6 +1030,7 @@
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr1.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr2.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk-fasad/msg11188_kadr3.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/rybinsk/parkovka-01.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -1068,13 +1068,13 @@
     <VideoURL>https://rutube.ru/video/private/f29d0f2ba8ec264b3802c8afdc69898d/?p=faoPbzC38u1B0YQfDnlOig</VideoURL>
     <Layout>https://realestate.maxcapital.ch/property/photos/plany/tolstogo8a.jpg</Layout>
     <Images>
-      <Image url="https://realestate.maxcapital.ch/property/photos/206/02.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/03.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/04.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/05.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/06.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/00.jpg" />
       <Image url="https://realestate.maxcapital.ch/property/photos/206/01.jpg" />
+      <Image url="https://realestate.maxcapital.ch/property/photos/206/02.jpg" />
     </Images>
   </Ad>
   <Ad>
@@ -1114,12 +1114,12 @@
     <Layout>https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/plans/201_kupino.jpg</Layout>
     <Images>
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/02.jpg?v=3" />
-      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/00.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/01.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/03.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/04.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/05.jpg?v=3" />
       <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/06.jpg?v=3" />
+      <Image url="https://raw.githubusercontent.com/LETSMAKEITAI/maxcapital-feeds/main/photos/kupino/00.jpg?v=3" />
     </Images>
   </Ad>
 </Ads>
